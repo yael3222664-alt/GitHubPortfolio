@@ -1,0 +1,38 @@
+@GitHubPortfolio.Api_HostAddress = http://localhost:5017
+
+### Get User Portfolio
+GET {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/portfolio
+Accept: application/json
+
+###
+
+### Search Repositories by Name
+GET {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/search?repoName=vue
+Accept: application/json
+
+###
+
+### Search by Language
+GET {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/search?language=typescript
+Accept: application/json
+
+###
+
+### Search by User
+GET {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/search?username=torvalds
+Accept: application/json
+
+###
+
+### Search with Multiple Filters
+GET {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/search?repoName=dotnet&language=csharp
+Accept: application/json
+
+###
+
+### Clear Cache (POST)
+POST {{GitHubPortfolio.Api_HostAddress}}/api/portfolio/cache/clear
+Accept: application/json
+Content-Type: application/json
+
+###
